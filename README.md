@@ -11,18 +11,18 @@ Star counts were refreshed on 2026-08-20.
 
 For the current automated rankings, see the weekly top 100 and weekly top 250 reports below.
 
-Latest weekly scan: 2026-11-23.
+Latest weekly scan: 2026-11-30.
 
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-11-29 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-11-30 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [jianboy/github-host](https://github.com/jianboy/github-host) | 393 | Python | auto get github host ip |
+| [joyautomation/nautilus](https://github.com/joyautomation/nautilus) | 56 | Go | SCADA as software: Go runtime + IEC 61131-3 + SvelteKit HMI, developed in VS Code |
 
-Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-11-29 language:Python`
+Selection query: `stars:51..250 fork:false archived:false is:public pushed:>=2025-11-30 language:Go`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
