@@ -6,6 +6,7 @@ Each row keeps the repository link, star count, primary language, site descripti
 
 | Date | Repository | Stars | Language | Site Description | Selection Query |
 | --- | --- | ---: | --- | --- | --- |
+| 2026-12-01 | [plannotator/plannotator-tui](https://github.com/plannotator/plannotator-tui) | 304 | Rust | Annotate Markdown or diffs in the terminal: select, comment, looks-good, delete; send the review to your agent. | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-01 language:Rust` |
 | 2026-11-30 | [joyautomation/nautilus](https://github.com/joyautomation/nautilus) | 56 | Go | SCADA as software: Go runtime + IEC 61131-3 + SvelteKit HMI, developed in VS Code | `stars:51..250 fork:false archived:false is:public pushed:>=2025-11-30 language:Go` |
 | 2026-11-29 | [jianboy/github-host](https://github.com/jianboy/github-host) | 393 | Python | auto get github host ip | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-11-29 language:Python` |
 | 2026-11-28 | [BerriAI/moyai](https://github.com/BerriAI/moyai) | 353 | Python | A self-hosted coding agent for background work - works with Claude Code, Codex, OpenCode & 100+ providers | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-11-28 language:Python` |

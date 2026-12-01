@@ -16,13 +16,13 @@ Latest weekly scan: 2026-11-30.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-11-30 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-01 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [joyautomation/nautilus](https://github.com/joyautomation/nautilus) | 56 | Go | SCADA as software: Go runtime + IEC 61131-3 + SvelteKit HMI, developed in VS Code |
+| [plannotator/plannotator-tui](https://github.com/plannotator/plannotator-tui) | 304 | Rust | Annotate Markdown or diffs in the terminal: select, comment, looks-good, delete; send the review to your agent. |
 
-Selection query: `stars:51..250 fork:false archived:false is:public pushed:>=2025-11-30 language:Go`
+Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-01 language:Rust`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
