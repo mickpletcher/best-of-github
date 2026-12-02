@@ -16,13 +16,13 @@ Latest weekly scan: 2026-11-30.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-01 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-02 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [plannotator/plannotator-tui](https://github.com/plannotator/plannotator-tui) | 304 | Rust | Annotate Markdown or diffs in the terminal: select, comment, looks-good, delete; send the review to your agent. |
+| [testem/testem](https://github.com/testem/testem) | 2,915 | JavaScript | Test'em 'Scripts! A test runner that makes Javascript unit testing fun. |
 
-Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-01 language:Rust`
+Selection query: `stars:1001..5000 fork:false archived:false is:public pushed:>=2025-12-02 language:JavaScript`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
