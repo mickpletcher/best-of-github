@@ -6,6 +6,7 @@ Each row keeps the repository link, star count, primary language, site descripti
 
 | Date | Repository | Stars | Language | Site Description | Selection Query |
 | --- | --- | ---: | --- | --- | --- |
+| 2026-12-07 | [jasperla/openbsd-wip](https://github.com/jasperla/openbsd-wip) | 289 | Python | OpenBSD work in progress ports | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-07 language:Python` |
 | 2026-12-06 | [CacheTherapistGrow/poker-stackbook](https://github.com/CacheTherapistGrow/poker-stackbook) | 274 | Rust | Free poker tracker: winnings graph with all-in EV, bb/100 by stake and position, hands played and your biggest pots, all from your own hand histories. | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-06 language:Rust` |
 | 2026-12-05 | [phishingclub/phishingclub](https://github.com/phishingclub/phishingclub) | 291 | Go | Simulation, Training and Red Team Phishing Framework | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-05 language:Go` |
 | 2026-12-04 | [StaysUp/agentbus](https://github.com/StaysUp/agentbus) | 250 | Go | Cross-vendor middleware for coding agents: every model call, its cost and the full conversation, through one gateway. | `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-04 language:Go` |

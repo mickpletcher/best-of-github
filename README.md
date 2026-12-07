@@ -11,18 +11,18 @@ Star counts were refreshed on 2026-08-20.
 
 For the current automated rankings, see the weekly top 100 and weekly top 250 reports below.
 
-Latest weekly scan: 2026-11-30.
+Latest weekly scan: 2026-12-07.
 
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-06 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-07 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [CacheTherapistGrow/poker-stackbook](https://github.com/CacheTherapistGrow/poker-stackbook) | 274 | Rust | Free poker tracker: winnings graph with all-in EV, bb/100 by stake and position, hands played and your biggest pots, all from your own hand histories. |
+| [jasperla/openbsd-wip](https://github.com/jasperla/openbsd-wip) | 289 | Python | OpenBSD work in progress ports |
 
-Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-06 language:Rust`
+Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-07 language:Python`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
