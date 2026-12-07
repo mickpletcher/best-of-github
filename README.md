@@ -20,7 +20,7 @@ Selected for 2026-12-07 from public, non-fork, non-archived repositories with re
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [jasperla/openbsd-wip](https://github.com/jasperla/openbsd-wip) | 289 | Python | OpenBSD work in progress ports |
+| [openJiuwen-ai/iCode](https://github.com/openJiuwen-ai/iCode) | 517 | Python | A lightweight, extensible, fully offline development platform and agent/workflow toolkit for the AI era, with an intuitive TUI, easy deployment, and complete control over your data, agents, and workflows. |
 
 Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-07 language:Python`
 <!-- github-of-the-day:end -->
