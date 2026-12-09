@@ -6,6 +6,7 @@ Each row keeps the repository link, star count, primary language, site descripti
 
 | Date | Repository | Stars | Language | Site Description | Selection Query |
 | --- | --- | ---: | --- | --- | --- |
+| 2026-12-09 | [alextanase24/opencode-message-timestamps](https://github.com/alextanase24/opencode-message-timestamps) | 6 | TypeScript | OpenCode TUI plugin that shows a local timestamp above user messages and appends the completion time to the assistant footer. | `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-09 language:TypeScript` |
 | 2026-12-08 | [cmu-db/dbdb.io](https://github.com/cmu-db/dbdb.io) | 596 | Python | The On-line Database of Databases | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-08 language:Python` |
 | 2026-12-07 | [openJiuwen-ai/iCode](https://github.com/openJiuwen-ai/iCode) | 517 | Python | A lightweight, extensible, fully offline development platform and agent/workflow toolkit for the AI era, with an intuitive TUI, easy deployment, and complete control over your data, agents, and workflows. | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-07 language:Python` |
 | 2026-12-06 | [CacheTherapistGrow/poker-stackbook](https://github.com/CacheTherapistGrow/poker-stackbook) | 274 | Rust | Free poker tracker: winnings graph with all-in EV, bb/100 by stake and position, hands played and your biggest pots, all from your own hand histories. | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-06 language:Rust` |

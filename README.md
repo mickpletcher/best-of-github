@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-07.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-08 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-09 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [cmu-db/dbdb.io](https://github.com/cmu-db/dbdb.io) | 596 | Python | The On-line Database of Databases |
+| [alextanase24/opencode-message-timestamps](https://github.com/alextanase24/opencode-message-timestamps) | 6 | TypeScript | OpenCode TUI plugin that shows a local timestamp above user messages and appends the completion time to the assistant footer. |
 
-Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-08 language:Python`
+Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-09 language:TypeScript`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
