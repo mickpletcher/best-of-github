@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-07.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-09 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-10 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [alextanase24/opencode-message-timestamps](https://github.com/alextanase24/opencode-message-timestamps) | 6 | TypeScript | OpenCode TUI plugin that shows a local timestamp above user messages and appends the completion time to the assistant footer. |
+| [cloudflare/kumo](https://github.com/cloudflare/kumo) | 4,349 | TypeScript | Cloudflare's component library for building modern web applications. |
 
-Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-09 language:TypeScript`
+Selection query: `stars:1001..5000 fork:false archived:false is:public pushed:>=2025-12-10 language:TypeScript`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.

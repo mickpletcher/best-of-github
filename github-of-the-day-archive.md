@@ -6,6 +6,7 @@ Each row keeps the repository link, star count, primary language, site descripti
 
 | Date | Repository | Stars | Language | Site Description | Selection Query |
 | --- | --- | ---: | --- | --- | --- |
+| 2026-12-10 | [cloudflare/kumo](https://github.com/cloudflare/kumo) | 4,349 | TypeScript | Cloudflare's component library for building modern web applications. | `stars:1001..5000 fork:false archived:false is:public pushed:>=2025-12-10 language:TypeScript` |
 | 2026-12-09 | [alextanase24/opencode-message-timestamps](https://github.com/alextanase24/opencode-message-timestamps) | 6 | TypeScript | OpenCode TUI plugin that shows a local timestamp above user messages and appends the completion time to the assistant footer. | `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-09 language:TypeScript` |
 | 2026-12-08 | [cmu-db/dbdb.io](https://github.com/cmu-db/dbdb.io) | 596 | Python | The On-line Database of Databases | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-08 language:Python` |
 | 2026-12-07 | [openJiuwen-ai/iCode](https://github.com/openJiuwen-ai/iCode) | 517 | Python | A lightweight, extensible, fully offline development platform and agent/workflow toolkit for the AI era, with an intuitive TUI, easy deployment, and complete control over your data, agents, and workflows. | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-07 language:Python` |
