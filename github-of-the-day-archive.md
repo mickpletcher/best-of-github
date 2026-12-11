@@ -6,6 +6,7 @@ Each row keeps the repository link, star count, primary language, site descripti
 
 | Date | Repository | Stars | Language | Site Description | Selection Query |
 | --- | --- | ---: | --- | --- | --- |
+| 2026-12-11 | [cap-js/mcp-server](https://github.com/cap-js/mcp-server) | 120 | JavaScript | MCP server for AI-assisted development of CAP applications | `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-11 language:JavaScript` |
 | 2026-12-10 | [cloudflare/kumo](https://github.com/cloudflare/kumo) | 4,349 | TypeScript | Cloudflare's component library for building modern web applications. | `stars:1001..5000 fork:false archived:false is:public pushed:>=2025-12-10 language:TypeScript` |
 | 2026-12-09 | [alextanase24/opencode-message-timestamps](https://github.com/alextanase24/opencode-message-timestamps) | 6 | TypeScript | OpenCode TUI plugin that shows a local timestamp above user messages and appends the completion time to the assistant footer. | `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-09 language:TypeScript` |
 | 2026-12-08 | [cmu-db/dbdb.io](https://github.com/cmu-db/dbdb.io) | 596 | Python | The On-line Database of Databases | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-08 language:Python` |
