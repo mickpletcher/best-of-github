@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-07.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-11 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-12 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [cap-js/mcp-server](https://github.com/cap-js/mcp-server) | 120 | JavaScript | MCP server for AI-assisted development of CAP applications |
+| [Mattex125/marionnet-rust](https://github.com/Mattex125/marionnet-rust) | 3 | Rust | Drop-in Rust port of the Marionnet virtual network simulator, compatible with .mar v3 projects and control socket protocol. |
 
-Selection query: `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-11 language:JavaScript`
+Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-12 language:Rust`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
