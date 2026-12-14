@@ -20,7 +20,7 @@ Selected for 2026-12-14 from public, non-fork, non-archived repositories with re
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [M17-Project/LinHT-hw](https://github.com/M17-Project/LinHT-hw) | 254 | JavaScript | LinHT - Linux-based, SDR handheld transceiver. |
+| [mdx-js/mdx-analyzer](https://github.com/mdx-js/mdx-analyzer) | 449 | JavaScript | MDX extension for Visual Studio Code |
 
 Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-14 language:JavaScript`
 <!-- github-of-the-day:end -->
