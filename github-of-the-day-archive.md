@@ -6,6 +6,7 @@ Each row keeps the repository link, star count, primary language, site descripti
 
 | Date | Repository | Stars | Language | Site Description | Selection Query |
 | --- | --- | ---: | --- | --- | --- |
+| 2026-12-14 | [M17-Project/LinHT-hw](https://github.com/M17-Project/LinHT-hw) | 254 | JavaScript | LinHT - Linux-based, SDR handheld transceiver. | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-14 language:JavaScript` |
 | 2026-12-13 | [Rianico/dsh-better-edit](https://github.com/Rianico/dsh-better-edit) | 52 | TypeScript | Hash-anchored read/edit/undo_last_edit tools for DeepSeek Harness (dsh), fewer token consumption, lower cost. | `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-13 language:TypeScript` |
 | 2026-12-12 | [Mattex125/marionnet-rust](https://github.com/Mattex125/marionnet-rust) | 3 | Rust | Drop-in Rust port of the Marionnet virtual network simulator, compatible with .mar v3 projects and control socket protocol. | `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-12 language:Rust` |
 | 2026-12-11 | [cap-js/mcp-server](https://github.com/cap-js/mcp-server) | 120 | JavaScript | MCP server for AI-assisted development of CAP applications | `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-11 language:JavaScript` |

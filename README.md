@@ -11,18 +11,18 @@ Star counts were refreshed on 2026-08-20.
 
 For the current automated rankings, see the weekly top 100 and weekly top 250 reports below.
 
-Latest weekly scan: 2026-12-07.
+Latest weekly scan: 2026-12-14.
 
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-13 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-14 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [Rianico/dsh-better-edit](https://github.com/Rianico/dsh-better-edit) | 52 | TypeScript | Hash-anchored read/edit/undo_last_edit tools for DeepSeek Harness (dsh), fewer token consumption, lower cost. |
+| [M17-Project/LinHT-hw](https://github.com/M17-Project/LinHT-hw) | 254 | JavaScript | LinHT - Linux-based, SDR handheld transceiver. |
 
-Selection query: `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-13 language:TypeScript`
+Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-14 language:JavaScript`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
