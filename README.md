@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-14.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-14 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-15 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [mdx-js/mdx-analyzer](https://github.com/mdx-js/mdx-analyzer) | 449 | JavaScript | MDX extension for Visual Studio Code |
+| [sdr-enthusiasts/docker-tar1090](https://github.com/sdr-enthusiasts/docker-tar1090) | 108 | Shell | Multi-arch tar1090 container for visualising ADSB data |
 
-Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-14 language:JavaScript`
+Selection query: `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-15 language:Shell`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
