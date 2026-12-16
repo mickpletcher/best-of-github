@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-14.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-15 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-16 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [sdr-enthusiasts/docker-tar1090](https://github.com/sdr-enthusiasts/docker-tar1090) | 108 | Shell | Multi-arch tar1090 container for visualising ADSB data |
+| [miekg/bpf](https://github.com/miekg/bpf) | 36 | Go | ebpf compiler in Go; Write Go, get ebpf |
 
-Selection query: `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-15 language:Shell`
+Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-16 language:Go`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.

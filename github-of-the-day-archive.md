@@ -6,6 +6,7 @@ Each row keeps the repository link, star count, primary language, site descripti
 
 | Date | Repository | Stars | Language | Site Description | Selection Query |
 | --- | --- | ---: | --- | --- | --- |
+| 2026-12-16 | [miekg/bpf](https://github.com/miekg/bpf) | 36 | Go | ebpf compiler in Go; Write Go, get ebpf | `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-16 language:Go` |
 | 2026-12-15 | [sdr-enthusiasts/docker-tar1090](https://github.com/sdr-enthusiasts/docker-tar1090) | 108 | Shell | Multi-arch tar1090 container for visualising ADSB data | `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-15 language:Shell` |
 | 2026-12-14 | [mdx-js/mdx-analyzer](https://github.com/mdx-js/mdx-analyzer) | 449 | JavaScript | MDX extension for Visual Studio Code | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-14 language:JavaScript` |
 | 2026-12-13 | [Rianico/dsh-better-edit](https://github.com/Rianico/dsh-better-edit) | 52 | TypeScript | Hash-anchored read/edit/undo_last_edit tools for DeepSeek Harness (dsh), fewer token consumption, lower cost. | `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-13 language:TypeScript` |
