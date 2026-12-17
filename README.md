@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-14.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-16 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-17 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [miekg/bpf](https://github.com/miekg/bpf) | 36 | Go | ebpf compiler in Go; Write Go, get ebpf |
+| [V2RayRoot/V2RayConfig](https://github.com/V2RayRoot/V2RayConfig) | 178 | Python | Automatically fetch free V2Ray configs from Telegram channels. |
 
-Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-16 language:Go`
+Selection query: `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-17 language:Python`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.

@@ -6,6 +6,7 @@ Each row keeps the repository link, star count, primary language, site descripti
 
 | Date | Repository | Stars | Language | Site Description | Selection Query |
 | --- | --- | ---: | --- | --- | --- |
+| 2026-12-17 | [V2RayRoot/V2RayConfig](https://github.com/V2RayRoot/V2RayConfig) | 178 | Python | Automatically fetch free V2Ray configs from Telegram channels. | `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-17 language:Python` |
 | 2026-12-16 | [miekg/bpf](https://github.com/miekg/bpf) | 36 | Go | ebpf compiler in Go; Write Go, get ebpf | `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-16 language:Go` |
 | 2026-12-15 | [sdr-enthusiasts/docker-tar1090](https://github.com/sdr-enthusiasts/docker-tar1090) | 108 | Shell | Multi-arch tar1090 container for visualising ADSB data | `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-15 language:Shell` |
 | 2026-12-14 | [mdx-js/mdx-analyzer](https://github.com/mdx-js/mdx-analyzer) | 449 | JavaScript | MDX extension for Visual Studio Code | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-14 language:JavaScript` |
