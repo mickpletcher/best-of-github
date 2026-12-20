@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-14.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-19 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-20 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [kodi-overlay/kodi-overlay](https://github.com/kodi-overlay/kodi-overlay) | 5 | Shell | A Gentoo overlay for Kodi |
+| [bryceforsm/Windows-ISO-Updater](https://github.com/bryceforsm/Windows-ISO-Updater) | 5 | PowerShell | Automate building patched Windows installation media. Downloads the latest packages from the Microsoft Update Catalog and slipstreams them into Windows 11 client and Windows Server ISOs using DISM. |
 
-Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-19 language:Shell`
+Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-20 language:PowerShell`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
