@@ -20,7 +20,7 @@ Selected for 2026-12-21 from public, non-fork, non-archived repositories with re
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [JTFNews/jtfnews](https://github.com/JTFNews/jtfnews) | 3 | Python | 24/7 live stream: only verifiable facts, no opinions, no adjectives, no interpretation. |
+| [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | 6 | Python | Test AI shopping agents against signed budgets before checkout. Open-source MCP server with human approvals, Shopify dev and WooCommerce catalog imports, Python and TypeScript clients. Simulated orders. |
 
 Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-21 language:Python`
 <!-- github-of-the-day:end -->

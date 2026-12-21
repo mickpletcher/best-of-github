@@ -6,7 +6,7 @@ Each row keeps the repository link, star count, primary language, site descripti
 
 | Date | Repository | Stars | Language | Site Description | Selection Query |
 | --- | --- | ---: | --- | --- | --- |
-| 2026-12-21 | [JTFNews/jtfnews](https://github.com/JTFNews/jtfnews) | 3 | Python | 24/7 live stream: only verifiable facts, no opinions, no adjectives, no interpretation. | `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-21 language:Python` |
+| 2026-12-21 | [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | 6 | Python | Test AI shopping agents against signed budgets before checkout. Open-source MCP server with human approvals, Shopify dev and WooCommerce catalog imports, Python and TypeScript clients. Simulated orders. | `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-21 language:Python` |
 | 2026-12-20 | [bryceforsm/Windows-ISO-Updater](https://github.com/bryceforsm/Windows-ISO-Updater) | 5 | PowerShell | Automate building patched Windows installation media. Downloads the latest packages from the Microsoft Update Catalog and slipstreams them into Windows 11 client and Windows Server ISOs using DISM. | `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-20 language:PowerShell` |
 | 2026-12-19 | [kodi-overlay/kodi-overlay](https://github.com/kodi-overlay/kodi-overlay) | 5 | Shell | A Gentoo overlay for Kodi | `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-19 language:Shell` |
 | 2026-12-18 | [bruhnn/BD2ModManager](https://github.com/bruhnn/BD2ModManager) | 495 | Rust | Brown Dust 2 Mod Manager to help you manage mods. | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-18 language:Rust` |
