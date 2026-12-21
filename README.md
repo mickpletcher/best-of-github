@@ -11,18 +11,18 @@ Star counts were refreshed on 2026-08-20.
 
 For the current automated rankings, see the weekly top 100 and weekly top 250 reports below.
 
-Latest weekly scan: 2026-12-14.
+Latest weekly scan: 2026-12-21.
 
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-20 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-21 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [bryceforsm/Windows-ISO-Updater](https://github.com/bryceforsm/Windows-ISO-Updater) | 5 | PowerShell | Automate building patched Windows installation media. Downloads the latest packages from the Microsoft Update Catalog and slipstreams them into Windows 11 client and Windows Server ISOs using DISM. |
+| [JTFNews/jtfnews](https://github.com/JTFNews/jtfnews) | 3 | Python | 24/7 live stream: only verifiable facts, no opinions, no adjectives, no interpretation. |
 
-Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-20 language:PowerShell`
+Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-21 language:Python`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
