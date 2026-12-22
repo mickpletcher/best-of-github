@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-21.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-21 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-22 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | 6 | Python | Test AI shopping agents against signed budgets before checkout. Open-source MCP server with human approvals, Shopify dev and WooCommerce catalog imports, Python and TypeScript clients. Simulated orders. |
+| [1ilence/lasvegas-launcher](https://github.com/1ilence/lasvegas-launcher) | 5 | PowerShell | Free Windows launcher for the Xbox Series PC emulators (VODKA, LarpCity, MiniXS, larp-amd): one-click install and updates, mods per emulator, shader preloading, save backups and the live Nightcrawler ranking. |
 
-Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-21 language:Python`
+Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-22 language:PowerShell`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
