@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-21.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-23 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-24 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [asheroto/winget-install](https://github.com/asheroto/winget-install) | 664 | PowerShell | Install WinGet using PowerShell! Prerequisites automatically installed. Works on Windows 10/11 and Server 2019/2022. |
+| [javierbrea/eslint-plugin-boundaries](https://github.com/javierbrea/eslint-plugin-boundaries) | 1,037 | TypeScript | Enforce architectural boundaries in your JavaScript and TypeScript projects |
 
-Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-23 language:PowerShell`
+Selection query: `stars:1001..5000 fork:false archived:false is:public pushed:>=2025-12-24 language:TypeScript`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
