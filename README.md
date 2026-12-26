@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-21.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-25 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-26 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [PeculiarVentures/PKI.js](https://github.com/PeculiarVentures/PKI.js) | 1,407 | TypeScript | PKI.js is a pure JavaScript library implementing the formats that are used in PKI applications (signing, encryption, certificate requests, OCSP and TSP requests/responses). It is built on WebCrypto (Web Cryptography API) and requires no plug-ins. |
+| [GarnServo/mc-startup-script](https://github.com/GarnServo/mc-startup-script) | 4 | PowerShell | Windows launcher for Minecraft servers - guided setup, automatic Java detection, calculated JVM/GC tuning (G1GC/ZGC), crash recovery, Discord webhooks, and safe self-updates. Just run START.bat. |
 
-Selection query: `stars:1001..5000 fork:false archived:false is:public pushed:>=2025-12-25 language:TypeScript`
+Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-26 language:PowerShell`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
