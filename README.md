@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-21.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-26 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-27 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [GarnServo/mc-startup-script](https://github.com/GarnServo/mc-startup-script) | 4 | PowerShell | Windows launcher for Minecraft servers - guided setup, automatic Java detection, calculated JVM/GC tuning (G1GC/ZGC), crash recovery, Discord webhooks, and safe self-updates. Just run START.bat. |
+| [PunishXIV/Saucy](https://github.com/PunishXIV/Saucy) | 83 | C# | Automates certain Gold Saucer mini-games. |
 
-Selection query: `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-26 language:PowerShell`
+Selection query: `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-27 language:C#`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
