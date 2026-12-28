@@ -20,7 +20,7 @@ Selected for 2026-12-28 from public, non-fork, non-archived repositories with re
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [chenxin-yan/crust](https://github.com/chenxin-yan/crust) | 426 | TypeScript | A TypeScript CLI framework with composable modules for humans and agents. |
+| [matrix-org/matrix-hookshot](https://github.com/matrix-org/matrix-hookshot) | 469 | TypeScript | A bridge between Matrix and multiple project management services, such as GitHub, GitLab and JIRA. |
 
 Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-28 language:TypeScript`
 <!-- github-of-the-day:end -->
