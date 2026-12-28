@@ -6,6 +6,7 @@ Each row keeps the repository link, star count, primary language, site descripti
 
 | Date | Repository | Stars | Language | Site Description | Selection Query |
 | --- | --- | ---: | --- | --- | --- |
+| 2026-12-28 | [chenxin-yan/crust](https://github.com/chenxin-yan/crust) | 426 | TypeScript | A TypeScript CLI framework with composable modules for humans and agents. | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-28 language:TypeScript` |
 | 2026-12-27 | [PunishXIV/Saucy](https://github.com/PunishXIV/Saucy) | 83 | C# | Automates certain Gold Saucer mini-games. | `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-27 language:C#` |
 | 2026-12-26 | [GarnServo/mc-startup-script](https://github.com/GarnServo/mc-startup-script) | 4 | PowerShell | Windows launcher for Minecraft servers - guided setup, automatic Java detection, calculated JVM/GC tuning (G1GC/ZGC), crash recovery, Discord webhooks, and safe self-updates. Just run START.bat. | `stars:3..50 fork:false archived:false is:public pushed:>=2025-12-26 language:PowerShell` |
 | 2026-12-25 | [PeculiarVentures/PKI.js](https://github.com/PeculiarVentures/PKI.js) | 1,407 | TypeScript | PKI.js is a pure JavaScript library implementing the formats that are used in PKI applications (signing, encryption, certificate requests, OCSP and TSP requests/responses). It is built on WebCrypto (Web Cryptography API) and requires no plug-ins. | `stars:1001..5000 fork:false archived:false is:public pushed:>=2025-12-25 language:TypeScript` |
