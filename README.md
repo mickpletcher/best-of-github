@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-28.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-28 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-29 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [matrix-org/matrix-hookshot](https://github.com/matrix-org/matrix-hookshot) | 469 | TypeScript | A bridge between Matrix and multiple project management services, such as GitHub, GitLab and JIRA. |
+| [guysoft/FullPageOS](https://github.com/guysoft/FullPageOS) | 4,497 | Shell | A raspberrypi distro to display a full page browser on boot |
 
-Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-28 language:TypeScript`
+Selection query: `stars:1001..5000 fork:false archived:false is:public pushed:>=2025-12-29 language:Shell`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
