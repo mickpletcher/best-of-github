@@ -16,13 +16,13 @@ Latest weekly scan: 2026-12-28.
 ## GitHub of the Day
 
 <!-- github-of-the-day:start -->
-Selected for 2026-12-29 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
+Selected for 2026-12-30 from public, non-fork, non-archived repositories with recent activity. This is random and is not based on popularity.
 
 | Repository | Stars | Language | Notes |
 | --- | ---: | --- | --- |
-| [guysoft/FullPageOS](https://github.com/guysoft/FullPageOS) | 4,497 | Shell | A raspberrypi distro to display a full page browser on boot |
+| [pensarai/apex](https://github.com/pensarai/apex) | 355 | TypeScript | AI-powered offensive security testing using autonomous agents, directly in your terminal. |
 
-Selection query: `stars:1001..5000 fork:false archived:false is:public pushed:>=2025-12-29 language:Shell`
+Selection query: `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-30 language:TypeScript`
 <!-- github-of-the-day:end -->
 
 Past picks are saved in the [GitHub of the Day Archive](github-of-the-day-archive.md). Repositories need at least 3 stars to be eligible.
