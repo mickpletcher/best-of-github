@@ -6,6 +6,7 @@ Each row keeps the repository link, star count, primary language, site descripti
 
 | Date | Repository | Stars | Language | Site Description | Selection Query |
 | --- | --- | ---: | --- | --- | --- |
+| 2027-01-01 | [huacnlee/noop](https://github.com/huacnlee/noop) | 354 | TypeScript | Your own AI team, so your day can be a no-op. | `stars:251..1000 fork:false archived:false is:public pushed:>=2026-01-01 language:TypeScript` |
 | 2026-12-31 | [clojure/brew-install](https://github.com/clojure/brew-install) | 91 | Shell | Clojure CLI installer | `stars:51..250 fork:false archived:false is:public pushed:>=2025-12-31 language:Shell` |
 | 2026-12-30 | [pensarai/apex](https://github.com/pensarai/apex) | 355 | TypeScript | AI-powered offensive security testing using autonomous agents, directly in your terminal. | `stars:251..1000 fork:false archived:false is:public pushed:>=2025-12-30 language:TypeScript` |
 | 2026-12-29 | [guysoft/FullPageOS](https://github.com/guysoft/FullPageOS) | 4,497 | Shell | A raspberrypi distro to display a full page browser on boot | `stars:1001..5000 fork:false archived:false is:public pushed:>=2025-12-29 language:Shell` |
